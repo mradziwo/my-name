@@ -1,0 +1,413 @@
+{
+ "snapshots": [
+  {
+   "date": "2026-12-03",
+   "citations": 6417,
+   "h_index": 22,
+   "i10_index": 24,
+   "papers": [
+    {
+     "title": "The open innovation research landscape: Established perspectives and emerging themes across different levels of analysis",
+     "citations": 1584
+    },
+    {
+     "title": "The smart factory: exploring adaptive and flexible manufacturing solutions",
+     "citations": 872
+    },
+    {
+     "title": "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?",
+     "citations": 731
+    },
+    {
+     "title": "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem",
+     "citations": 608
+    },
+    {
+     "title": "Digital transformation, for better or worse: a critical multi‐level research agenda",
+     "citations": 604
+    },
+    {
+     "title": "Ecosystem types: A systematic review on boundaries and goals",
+     "citations": 441
+    },
+    {
+     "title": "The Open Innovation in Science research field: a collaborative conceptualisation approach",
+     "citations": 388
+    },
+    {
+     "title": "Efficient Triple Helix collaboration fostering local niche innovation projects–A case from Denmark",
+     "citations": 229
+    },
+    {
+     "title": "Creating and capturing value in a regional innovation ecosystem: A study of how manufacturing SMEs develop collaborative solutions",
+     "citations": 190
+    },
+    {
+     "title": "Exploring regional innovation ecosystems: An empirical study in China",
+     "citations": 136
+    },
+    {
+     "title": "Ecosystem effectuation: creating new value through open innovation during a pandemic",
+     "citations": 122
+    },
+    {
+     "title": "DĄBROWSKA ET AL",
+     "citations": 68
+    },
+    {
+     "title": "The Oxford Handbook of Open Innovation",
+     "citations": 64
+    },
+    {
+     "title": "Examining Open Innovation in Science (OIS): what Open Innovation can and cannot offer the science of science",
+     "citations": 49
+    },
+    {
+     "title": "The Future of Open Innovation",
+     "citations": 47
+    },
+    {
+     "title": "Textile fabric defect detection using enhanced deep convolutional neural network with safe human–robot collaborative interaction",
+     "citations": 46
+    },
+    {
+     "title": "Managing SMEs’ Collaboration Across Organizational Boundaries Within a Regional Business Ecosystem",
+     "citations": 28
+    },
+    {
+     "title": "Overcoming Organizational Obstacles to Open Innovation Success",
+     "citations": 27
+    },
+    {
+     "title": "Predictors and outcomes of individual knowledge on early-stage pandemic: Social media, information credibility, public opinion, and behaviour in a large-scale global study",
+     "citations": 25
+    },
+    {
+     "title": "Open Innovation in Regional Innovation Clusters and Entrepreneurship Ecosystems",
+     "citations": 24
+    },
+    {
+     "title": "Open Innovation in Small and Medium-Sized Enterprises.",
+     "citations": 24
+    },
+    {
+     "title": "Open Innovation as a Field of Knowledge",
+     "citations": 23
+    },
+    {
+     "title": "Network-based automation for SMEs",
+     "citations": 18
+    },
+    {
+     "title": "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem",
+     "citations": 15
+    },
+    {
+     "title": "Managing open innovation across SMEs: The case of a regional ecosystem",
+     "citations": 8
+    },
+    {
+     "title": "Towards a sustainable agri-food ecosystem: the case study of South Korean public food procurement",
+     "citations": 6
+    },
+    {
+     "title": "Exploring inter-organizational collaboration for innovation in a regional ecosystem",
+     "citations": 5
+    },
+    {
+     "title": "The impact of innovation vouchers on Green Innovation Efficiency",
+     "citations": 4
+    },
+    {
+     "title": "The Good, the Bad, the Ugly, and the Beautiful of Digital Transformation: A Critical Multi-Level Research Agenda",
+     "citations": 3
+    },
+    {
+     "title": "The Role of Social Innovation and Social Entrepreneurship from a multicultural Innovation Ecosystem Perspective",
+     "citations": 3
+    },
+    {
+     "title": "Exploring manufacturing solutions for SMEs",
+     "citations": 3
+    },
+    {
+     "title": "Data Governance in Digital Ecosystems",
+     "citations": 2
+    },
+    {
+     "title": "Breaking Internal Silos with Inside-In Open Innovation–a Friction Based View",
+     "citations": 2
+    },
+    {
+     "title": "Doors wide shut-Towards A Framework for Open-Innovation, Business Model, Strategy and Beyond",
+     "citations": 2
+    },
+    {
+     "title": "Transforming & Transitioning Your Firm During Geo-Political Unrest Through Open Innovation",
+     "citations": 2
+    },
+    {
+     "title": "International Data Spaces: A Collaborative Organizational Moonshot",
+     "citations": 2
+    },
+    {
+     "title": "Moving Forward Together in Uncertain Times",
+     "citations": 2
+    },
+    {
+     "title": "Managing inter-organizational collaboration of SMEs in a regional ecosystem",
+     "citations": 2
+    },
+    {
+     "title": "Ecosystem effectuation: creating new value through open innovation during a pandemic (vol 52, pg 376, 2022)",
+     "citations": 1
+    },
+    {
+     "title": "How (open) business models respond to unanticipated shocks?",
+     "citations": 1
+    },
+    {
+     "title": "Technology Social Ventures as Social Change Actors–an Innovation Ecosystem Perspective",
+     "citations": 1
+    },
+    {
+     "title": "Building the infrastructure for data sovereignty–Open Data Standard Innovation Case Study",
+     "citations": 1
+    },
+    {
+     "title": "The good, the bad, the ugly and the beautiful of digital transformation: A critical cross-level research agenda",
+     "citations": 1
+    },
+    {
+     "title": "Ecosystem types: A Review on boundaries and goals",
+     "citations": 1
+    },
+    {
+     "title": "Innovative collaboration in implementation of automation solutions in SMEs",
+     "citations": 1
+    },
+    {
+     "title": "The Smart Factory: Exploring an Open Innovation Solution for Manufacturing Ecosystems",
+     "citations": 1
+    },
+    {
+     "title": "One Exemplar to Rule Them All: Stigmatizing the US Blockchain Voting Category via Exemplification",
+     "citations": 0
+    },
+    {
+     "title": "Who Am I at Work?: Exploring How Innovation and Work’s Shifting Nature Shape Occupational Identity",
+     "citations": 0
+    },
+    {
+     "title": "The Socio-Cultural Dynamics of Blockchain Platforms: Beyond Decentralization and Algorithms",
+     "citations": 0
+    },
+    {
+     "title": "Co-creation for Sustainable Innovation",
+     "citations": 0
+    },
+    {
+     "title": "Exploring Professional Identity Transformation of Scientists Through Capability-Building Interventions",
+     "citations": 0
+    },
+    {
+     "title": "The sociocognitive formation of category stigma: The case of blockchain voting in US election",
+     "citations": 0
+    },
+    {
+     "title": "Dyadic Relationships for Collaborative Innovation: Lessons from the Danish Wind Industry",
+     "citations": 0
+    },
+    {
+     "title": "Open Innovation in Global Healthcare Emerging Technologies and Business Models",
+     "citations": 0
+    },
+    {
+     "title": "Deep Impact? The influence of Open Science and Open Innovation on individual research networks: An Exploratory Case Study",
+     "citations": 0
+    },
+    {
+     "title": "How a megacity builds cooperation with rural areas in public food procurement: Inter-municipal cooperation Korean Seoul study case with an ecosystem lens",
+     "citations": 0
+    },
+    {
+     "title": "Value Appropriation in a Public Setting: The case of a Mobile Voting Ecosystem in the US Elections",
+     "citations": 0
+    },
+    {
+     "title": "A Predictive Tool for the Emergence of Technology-Centered Innovation Ecosystems",
+     "citations": 0
+    },
+    {
+     "title": "When the Hero Becomes the Villain: The Stigmatization of Blockchain Voting in the US Elections",
+     "citations": 0
+    },
+    {
+     "title": "Too Closed and too Open to Succeed: The Case of a Mobile Voting Ecosystem in the US",
+     "citations": 0
+    },
+    {
+     "title": "The Future of Open Innovation",
+     "citations": 0
+    },
+    {
+     "title": "25. Open Innovation in Regional Innovation Clusters and Entrepreneurial Ecosystems",
+     "citations": 0
+    },
+    {
+     "title": "Open Innovation. Oxford University Press. Chapter 2.",
+     "citations": 0
+    },
+    {
+     "title": "A Framework for Opening up organisational strategy, business model and innovation process",
+     "citations": 0
+    },
+    {
+     "title": "Exploring the Emerging Power-to-X Ecosystem in Denmark",
+     "citations": 0
+    },
+    {
+     "title": "Handbook of Open Innovation. Oxford University Press. Chapter 8.",
+     "citations": 0
+    },
+    {
+     "title": "Towards A Framework for Open-Innovation, Business Model, Strategy, and Beyond",
+     "citations": 0
+    },
+    {
+     "title": "Data Governance in Digital Ecosystems",
+     "citations": 0
+    },
+    {
+     "title": "EXPLORING EFFECTIVENESS OF THE IMPLEMENTATION OF SOCIAL INNOVATION AND SOCIAL ENTREPRENEURSHIP FROM A MULTICULTURAL (INNOVATION) ECOSYSTEM PERSPECTIVE",
+     "citations": 0
+    },
+    {
+     "title": "Predictors and outcomes of knowledge on COVID-19: Social media, information credibility, public opinion and behaviour in a large-scale global study",
+     "citations": 0
+    },
+    {
+     "title": "Responsible Digital Transformation for Society",
+     "citations": 0
+    },
+    {
+     "title": "International Data Spaces Association (IDSA): A Collaborative Organizational Moonshot–teaching case notes",
+     "citations": 0
+    },
+    {
+     "title": "Predictors and outcomes of individual knowledge on early-stage pandemic",
+     "citations": 0
+    },
+    {
+     "title": "Post-COVID: Recovery Strategies through Open Innovation–Capturing Value from User Cases under Development",
+     "citations": 0
+    },
+    {
+     "title": "The Sky is the limit: Creating new value through open innovation during a pandemic",
+     "citations": 0
+    },
+    {
+     "title": "Spin-offs’ Organizational Strategies and Business Models: evidence from a case study",
+     "citations": 0
+    },
+    {
+     "title": "Post-COVID: Recovery Strategies through Open Innovation: Capturing Value from Use Cases under Development",
+     "citations": 0
+    },
+    {
+     "title": "Moving Forward Together in Uncertain Times: Berkeley Innovation Forum Spring 2020",
+     "citations": 0
+    },
+    {
+     "title": "Cluster governance and open innovation practices of SMEs: a comparative study",
+     "citations": 0
+    },
+    {
+     "title": "Cluster governance and open innovation practices of SMEs: a comparative study",
+     "citations": 0
+    },
+    {
+     "title": "Researching Open Innovation: Theoretical Perspectives and Empirical Settings for Future Research.",
+     "citations": 0
+    },
+    {
+     "title": "Effects of Cluster Governance on Open Innovation practices of SMEs: Analysing Danish and French context",
+     "citations": 0
+    },
+    {
+     "title": "Learning how to do out-of-the-box research: An exploratory study on the value of capability building in open and collaborative science practices",
+     "citations": 0
+    },
+    {
+     "title": "Exploring inter-organizational collaboration between SMEs and other ecosystem stakeholders",
+     "citations": 0
+    },
+    {
+     "title": "Opening a black box of successful doctorate: 10 recommendations on doing a Ph. D. in management",
+     "citations": 0
+    },
+    {
+     "title": "Innovative Entrepreneurial Knowledge-based Business Ecosystems: Old wine in new bottles?",
+     "citations": 0
+    },
+    {
+     "title": "Researching Open Innovation: Theoretical Perspectives and Empirical Settings for Future Research",
+     "citations": 0
+    },
+    {
+     "title": "Ecosystem development through value creation and capturing processes",
+     "citations": 0
+    },
+    {
+     "title": "Smart Factory: Growth through Collaboration and Technology",
+     "citations": 0
+    },
+    {
+     "title": "Exploring Inter-organizational Collaboration for Innovation in a Regional Ecosystem: Doctoral Dissertation",
+     "citations": 0
+    },
+    {
+     "title": "Collaborative innovation effort and size in alliances",
+     "citations": 0
+    },
+    {
+     "title": "Conditions for entrepreneurial ecosystem development: the SMEs perspective",
+     "citations": 0
+    },
+    {
+     "title": "Effects of Cluster Governance on Open Innovation practices of SMEs: Analysing Danish and French context",
+     "citations": 0
+    },
+    {
+     "title": "Den Smarte Fabrik: Samarbejde mellem virksomheder-en vej til vækst",
+     "citations": 0
+    },
+    {
+     "title": "An Action Research Approach to an Ecosystem Business Model Development",
+     "citations": 0
+    },
+    {
+     "title": "The Smart Factory: Exploring an Emerging Solution for Open Manufacturing Ecosystems",
+     "citations": 0
+    },
+    {
+     "title": "Smart Factory-Innovation and Growth in SMEs",
+     "citations": 0
+    },
+    {
+     "title": "An Action Research Approach to an Ecosystem Business Model Development",
+     "citations": 0
+    },
+    {
+     "title": "Open innovation in SMEs: Prerequisites for the ecosystem development",
+     "citations": 0
+    },
+    {
+     "title": "Den Smarte Fabrik: Udforskning af tilpasningsdygtige og fleksible produktionsløsninger",
+     "citations": 0
+    }
+   ]
+  }
+ ],
+ "name": "Agnes Radziwon"
+}
