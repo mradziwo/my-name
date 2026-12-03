@@ -1,7 +1,9 @@
 """Fetch Google Scholar profile stats and append a daily snapshot to data/history.json."""
 import html
 import json
+import os
 import re
+import sys
 import urllib.request
 from datetime import date
 from pathlib import Path
@@ -84,12 +86,30 @@ def fetch_citing(limit: int = 40) -> None:
     print(f"{len(items[:limit])} recent citing papers")
 
 
+def fetch_serpapi(key: str) -> dict:
+    """Scholar stats via SerpAPI (works from CI where direct scraping is blocked)."""
+    url = ("https://serpapi.com/search.json?engine=google_scholar_author"
+           f"&author_id={USER}&hl=en&num=100&api_key={key}")
+    with urllib.request.urlopen(url, timeout=60) as r:
+        d = json.loads(r.read())
+    t = {k: v for row in d["cited_by"]["table"] for k, v in row.items()}
+    return {
+        "name": d["author"]["name"],
+        "citations": t["citations"]["all"], "h_index": t["h_index"]["all"], "i10_index": t["i10_index"]["all"],
+        "papers": [{"title": a["title"], "citations": (a.get("cited_by") or {}).get("value") or 0}
+                   for a in d.get("articles", [])],
+    }
+
+
 def main() -> None:
     try:
         fetch_citing()
     except Exception as e:  # the feed must not block the daily snapshot
         print("citing feed failed:", e)
-    data = parse(fetch())
+    if "--citing-only" in sys.argv:  # Scholar blocks datacenter IPs (CI); stats come from a local run
+        return
+    key = os.environ.get("SERPAPI_KEY")
+    data = fetch_serpapi(key) if key else parse(fetch())
     history = json.loads(OUT.read_text("utf-8")) if OUT.exists() else {"snapshots": []}
     history["name"] = data.pop("name")
     snap = {"date": date.today().isoformat(), **data}
