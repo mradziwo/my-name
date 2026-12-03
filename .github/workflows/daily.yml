@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -22,3 +23,7 @@ jobs:
           git commit -m "Daily update" || exit 0
           git pull --rebase
           git push
+      - name: Keep scheduled workflow from being auto-disabled
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable daily.yml || true
