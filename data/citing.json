@@ -2,6 +2,19 @@
  "updated": "2026-12-04",
  "items": [
   {
+   "title": "Innovation and Entrepreneurial ecosystems: A study on SMEs and technological innovation for the Industrial Internet of Things",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1016/j.technovation.2026.103787",
+   "venue": "Technovation",
+   "authors": [
+    "Aldo Stornelli",
+    "Sunghwan Cho"
+   ],
+   "cites": [
+    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
+   ]
+  },
+  {
    "title": "Quality Management Systems and Digital Transformation: From Hierarchical to Autonomous Control",
    "date": "2026-11-30",
    "url": "https://doi.org/10.12776/qip.v30i3.2417",
@@ -542,19 +555,6 @@
    ],
    "cites": [
     "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
-   ]
-  },
-  {
-   "title": "Beating the crowd: The interplay of firm experience and industry dynamics in radical innovation",
-   "date": "2026-10-30",
-   "url": "https://doi.org/10.1016/j.techfore.2026.124939",
-   "venue": "Technological Forecasting and Social Change",
-   "authors": [
-    "Alexander Michael Brem",
-    "Petra A. Nylund"
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
   }
  ]
