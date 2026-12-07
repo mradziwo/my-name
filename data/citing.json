@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "title": "Balancing top-down steering and bottom-up action: productive tensions and complementarities between mission-oriented innovation systems and ecosystems",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1016/j.eist.2026.101244",
+   "venue": "Environmental Innovation and Societal Transitions",
+   "authors": [
+    "Jinghan Li",
+    "Maral Mahdad",
+    "Cees Leeuwis",
+    "Laurens Klerkx"
+   ],
+   "cites": [
+    "Ecosystem types: A systematic review on boundaries and goals"
+   ]
+  },
   {
    "title": "Innovation and Entrepreneurial ecosystems: A study on SMEs and technological innovation for the Industrial Internet of Things",
    "date": "2026-12-03",
@@ -539,22 +554,6 @@
    ],
    "cites": [
     "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
-   ]
-  },
-  {
-   "title": "Open innovation strategy for sustainability: A case study of a CO₂ capture patent using AI, ML and blockchain in the Colombian cocoa agroforestry system",
-   "date": "2026-11-01",
-   "url": "https://doi.org/10.1016/j.joitmc.2026.100915",
-   "venue": "Journal of Open Innovation Technology Market and Complexity",
-   "authors": [
-    "Henry Fernández Pinto",
-    "Iván Guillermo Ramírez Zambrano",
-    "Stephanie Prada Villamizar",
-    "Diego Andrés Angarita Moncada",
-    "et al."
-   ],
-   "cites": [
-    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
    ]
   }
  ]
