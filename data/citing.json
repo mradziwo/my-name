@@ -2,6 +2,33 @@
  "updated": "2026-12-07",
  "items": [
   {
+   "title": "The Role of Open Innovation and Social Innovation Barriers in Social Innovation Approach in Manufacturing Firms",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.47260/amae/1713",
+   "venue": "Advances in management and applied economics",
+   "authors": [
+    "Sandra Yesenia Pinzón-Castro"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "Enhancing Financial Performance Through Exploitation and Exploration: The Mediating Role of Innovation Capacity and the Moderating Role of Market Complexity in Indonesian Batik SMEs",
+   "date": "2026-12-06",
+   "url": "https://doi.org/10.32764/m2n42h37",
+   "venue": "MARGIN ECO",
+   "authors": [
+    "Zakiyah Zulfa Rahmah",
+    "Sudarmiatin Sudarmiatin",
+    "Puji Handayati",
+    "Naswan Suharsono"
+   ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
    "title": "Balancing top-down steering and bottom-up action: productive tensions and complementarities between mission-oriented innovation systems and ecosystems",
    "date": "2026-12-05",
    "url": "https://doi.org/10.1016/j.eist.2026.101244",
@@ -27,6 +54,21 @@
    ],
    "cites": [
     "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
+   ]
+  },
+  {
+   "title": "Dynamic green technology investment matching strategies under uncertainty: A decision framework integrating preference modeling with goodwill–greenness dimensions",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.omega.2026.103716",
+   "venue": "Omega",
+   "authors": [
+    "Jingyi Wang",
+    "Hua Xu",
+    "Minggang Wang",
+    "Lixin Tian"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
    ]
   },
   {
@@ -513,47 +555,6 @@
    "cites": [
     "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis",
     "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
-   ]
-  },
-  {
-   "title": "How Digital Systems Shape Organisational Resilience: A Mechanism-Based Model from Australian Infrastructure Organisations",
-   "date": "2026-11-01",
-   "url": "https://doi.org/10.1016/j.joitmc.2026.100919",
-   "venue": "Journal of Open Innovation Technology Market and Complexity",
-   "authors": [
-    "Moataz Mahmoud",
-    "Ka Ching Chan",
-    "Mustafa Ally"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "Ecosystem management capabilities for commercializing autonomous vehicle solutions",
-   "date": "2026-11-01",
-   "url": "https://doi.org/10.1016/j.jsinno.2026.200604",
-   "venue": "Journal of Strategy & Innovation",
-   "authors": [
-    "Rocky Mahmud"
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "Regionale Innovationsökosysteme verstehen, entwickeln und gestalten",
-   "date": "2026-11-01",
-   "url": "https://doi.org/10.24406/publica-8180",
-   "venue": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
-   "authors": [
-    "Patrick Ruess",
-    "Anna Katharina Eberhardt",
-    "Nicole Gladilov",
-    "Jens Neuhüttler"
-   ],
-   "cites": [
-    "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
    ]
   }
  ]
