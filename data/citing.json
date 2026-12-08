@@ -72,6 +72,22 @@
    ]
   },
   {
+   "title": "Innovation ecosystems in times of crisis: a dynamic capabilities approach",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.jik.2026.101220",
+   "venue": "Journal of Innovation & Knowledge",
+   "authors": [
+    "Dominique Lepore",
+    "Lorenzo Compagnucci",
+    "Francesca Spigarelli",
+    "Alessandra Micozzi",
+    "et al."
+   ],
+   "cites": [
+    "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
+   ]
+  },
+  {
    "title": "Quality Management Systems and Digital Transformation: From Hierarchical to Autonomous Control",
    "date": "2026-11-30",
    "url": "https://doi.org/10.12776/qip.v30i3.2417",
@@ -97,6 +113,20 @@
    ],
    "cites": [
     "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
+   "title": "How digital systems shape organisational resilience: A mechanism-based model from Australian infrastructure organisations",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1016/j.joitmc.2026.100919",
+   "venue": "Journal of Open Innovation Technology Market and Complexity",
+   "authors": [
+    "Moataz Mahmoud",
+    "Ka Ching Chan",
+    "Mustafa Ally"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
    ]
   },
   {
@@ -526,35 +556,6 @@
    ],
    "cites": [
     "Textile Fabric Defect Detection Using Enhanced Deep Convolutional Neural Network with Safe Human–Robot Collaborative Interaction"
-   ]
-  },
-  {
-   "title": "Room to steer, space to participate: How transition teams govern urban energy mission arenas in Roeselare, Belgium",
-   "date": "2026-11-01",
-   "url": "https://doi.org/10.1016/j.erss.2026.105058",
-   "venue": "Energy Research & Social Science",
-   "authors": [
-    "Dieudonnee Cobben",
-    "Petra C. M. Neessen",
-    "Maral Mahdad",
-    "Griet Juwet"
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "Inbound, Outbound and Coupled Open Innovation and Innovation Performance: Evidence from Renault’s Business Ecosystem in Tangier, Morocco",
-   "date": "2026-11-01",
-   "url": "https://doi.org/10.21494/iste.op.2026.1511",
-   "venue": "Science Technologie Développement",
-   "authors": [
-    "Oumaima ELBOUZIDI",
-    "Si Mohamed Ben Massou"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis",
-    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
    ]
   }
  ]
