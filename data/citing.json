@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
+  {
+   "title": "Mapping the autonomous mobility ecosystem: a text-analytics-driven approach",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1080/01605682.2026.2771869",
+   "venue": "Journal of the Operational Research Society",
+   "authors": [
+    "Zsofia Baruwa",
+    "Zhen Zhu",
+    "Preetam Basu",
+    "Emel Aktaş"
+   ],
+   "cites": [
+    "The Oxford Handbook of Open Innovation"
+   ]
+  },
+  {
+   "title": "Сценарний аналіз координації портфеля інноваційно-інвестиційних проєктів",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.54929/3041-2390-2026-10-02-02",
+   "venue": "Вісник Академії праці, соціальних відносин і туризму. Серія: економіка, психологія та управління.",
+   "authors": [
+    "Tetiana Hudz",
+    "Maksym V. Lytvyniuk"
+   ],
+   "cites": [
+    "Ecosystem types: A systematic review on boundaries and goals"
+   ]
+  },
   {
    "title": "The Role of Open Innovation and Social Innovation Barriers in Social Innovation Approach in Manufacturing Firms",
    "date": "2026-12-07",
@@ -529,33 +557,6 @@
    ],
    "cites": [
     "Digital transformation, for better or worse: a critical multi‐level research agenda"
-   ]
-  },
-  {
-   "title": "Open Innovation Adoption Barriers: A Multidimensional Meta-Synthesis and Contextual Prioritization Framework",
-   "date": "2026-11-01",
-   "url": "https://journalfwdmj.com/index.php/fwdmj/article/view/279",
-   "venue": "Future of Work and Digital Management Journal",
-   "authors": [
-    "Ehsan Afsari",
-    "Mahdi Nasrollahi"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "IMPLEMENTAÇÃO DE SISTEMA DE VISÃO COMPUTACIONAL PARA INSPEÇÃO DA QUALIDADE EM PROCESSOS TÊXTEIS: UMA ABORDAGEM DE QUALIDADE 4.0 BASEADA EM PESQUISA-AÇÃO",
-   "date": "2026-11-01",
-   "url": "https://doi.org/10.14488/enegep2026_tn_st_446_2238_52637",
-   "venue": "Anais ... Encontro Nacional de Engenharia de Produção/Anais do Encontro Nacional de Engenharia de Produção",
-   "authors": [
-    "ANA JULIA DAL FORNO",
-    "Tathiana Pettenuci da Silva",
-    "Sandra Regina Rech"
-   ],
-   "cites": [
-    "Textile Fabric Defect Detection Using Enhanced Deep Convolutional Neural Network with Safe Human–Robot Collaborative Interaction"
    ]
   }
  ]
