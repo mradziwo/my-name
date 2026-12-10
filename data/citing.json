@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "title": "Organizational Capabilities and Business Performance in SMEs: The Mediating Roles of Digital Technology Use and Innovation Performance",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.3390/admsci16120620",
+   "venue": "Administrative Sciences",
+   "authors": [
+    "Luis Enrique Valdez-Juárez",
+    "José Alonso Ruiz-Zamora",
+    "Mauricio Castillo‐Vergara",
+    "Elva Alicia Ramos-Escobar"
+   ],
+   "cites": [
+    "The Oxford Handbook of Open Innovation"
+   ]
+  },
   {
    "title": "Mapping the autonomous mobility ecosystem: a text-analytics-driven approach",
    "date": "2026-12-08",
@@ -139,6 +154,16 @@
     "Paavo Ritala",
     "Henri Hussinki"
    ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
+   "title": "XI International Scientific and Professional Conference: Business Development Conference 2026",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.62900/bdc.2026",
+   "venue": "",
+   "authors": [],
    "cites": [
     "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
@@ -531,32 +556,6 @@
    ],
    "cites": [
     "The Oxford Handbook of Open Innovation"
-   ]
-  },
-  {
-   "title": "Top-Down Entrepreneur Support Process Design: A Framework for Resource-Constrained Ecosystems",
-   "date": "2026-11-03",
-   "url": "https://doi.org/10.1108/978-1-80592-857-720261006",
-   "venue": "Emerald Group Publishing Limited eBooks",
-   "authors": [
-    "Victor Schiller"
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "Cooperation Mechanisms and Coordination Structures in Algorithmic Open Innovation",
-   "date": "2026-11-02",
-   "url": "https://doi.org/10.1080/08956308.2026.2732633",
-   "venue": "Research-Technology Management",
-   "authors": [
-    "Petra A. Nylund",
-    "Xavier Ferràs",
-    "Alexander Michael Brem"
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
   }
  ]
