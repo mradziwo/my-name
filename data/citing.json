@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
   {
    "title": "Organizational Capabilities and Business Performance in SMEs: The Mediating Roles of Digital Technology Use and Innovation Performance",
@@ -57,6 +57,21 @@
    ]
   },
   {
+   "title": "Dynamic green technology investment matching strategies under uncertainty: A decision framework integrating preference modeling with goodwill–greenness dimensions",
+   "date": "2026-12-06",
+   "url": "https://doi.org/10.1016/j.omega.2026.103716",
+   "venue": "Omega",
+   "authors": [
+    "Jingyi Wang",
+    "Hua Xu",
+    "Minggang Wang",
+    "Lixin Tian"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
    "title": "Enhancing Financial Performance Through Exploitation and Exploration: The Mediating Role of Innovation Capacity and the Moderating Role of Market Complexity in Indonesian Batik SMEs",
    "date": "2026-12-06",
    "url": "https://doi.org/10.32764/m2n42h37",
@@ -97,21 +112,6 @@
    ],
    "cites": [
     "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
-   ]
-  },
-  {
-   "title": "Dynamic green technology investment matching strategies under uncertainty: A decision framework integrating preference modeling with goodwill–greenness dimensions",
-   "date": "2026-12-01",
-   "url": "https://doi.org/10.1016/j.omega.2026.103716",
-   "venue": "Omega",
-   "authors": [
-    "Jingyi Wang",
-    "Hua Xu",
-    "Minggang Wang",
-    "Lixin Tian"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
    ]
   },
   {
@@ -164,6 +164,19 @@
    "url": "https://doi.org/10.62900/bdc.2026",
    "venue": "",
    "authors": [],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
+   "title": "DIGITALIZATION OF OPERATIONAL PROCESSES AS A DETERMINANT OF MARKET FLEXIBILITY AND RESPONSIVENESS OF SMEs IN BOSNIA AND HERZEGOVINA",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.62900/bdc.202601027",
+   "venue": "",
+   "authors": [
+    "Bahrija Umihanić",
+    "Ferid Begić"
+   ],
    "cites": [
     "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
@@ -543,19 +556,6 @@
    ],
    "cites": [
     "Digital transformation, for better or worse: a critical multi‐level research agenda"
-   ]
-  },
-  {
-   "title": "When technologies transform: a consideration of open innovation's contributions to operations management",
-   "date": "2026-11-03",
-   "url": "https://doi.org/10.1108/ijopm-06-2026-0939",
-   "venue": "International Journal of Operations & Production Management",
-   "authors": [
-    "Henry W. Chesbrough",
-    "Yixuan Shi"
-   ],
-   "cites": [
-    "The Oxford Handbook of Open Innovation"
    ]
   }
  ]
