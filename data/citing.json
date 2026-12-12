@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
   {
    "title": "Organizational Capabilities and Business Performance in SMEs: The Mediating Roles of Digital Technology Use and Innovation Performance",
@@ -35,7 +35,7 @@
    "title": "Сценарний аналіз координації портфеля інноваційно-інвестиційних проєктів",
    "date": "2026-12-08",
    "url": "https://doi.org/10.54929/3041-2390-2026-10-02-02",
-   "venue": "Вісник Академії праці, соціальних відносин і туризму. Серія: економіка, психологія та управління.",
+   "venue": "Вісник Академії праці, соціальних відносин і туризму. Серія: економіка, психологія та управління",
    "authors": [
     "Tetiana Hudz",
     "Maksym V. Lytvyniuk"
@@ -295,6 +295,22 @@
    ]
   },
   {
+   "title": "Open innovation strategy for sustainability: A case study of a CO₂ capture patent using AI, ML and blockchain in the Colombian cocoa agroforestry system",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1016/j.joitmc.2026.100915",
+   "venue": "Journal of Open Innovation Technology Market and Complexity",
+   "authors": [
+    "Henry Fernández Pinto",
+    "Iván Guillermo Ramírez Zambrano",
+    "Stephanie Prada Villamizar",
+    "Diego Andrés Angarita Moncada",
+    "et al."
+   ],
+   "cites": [
+    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
+   ]
+  },
+  {
    "title": "The Path from Open Innovation to Innovation Performance: The Roles of Employee Perseverance of Effort and Thriving at Work",
    "date": "2026-11-17",
    "url": "https://doi.org/10.3390/systems14111471",
@@ -540,22 +556,6 @@
    ],
    "cites": [
     "The Smart Factory: Exploring Adaptive and Flexible Manufacturing Solutions"
-   ]
-  },
-  {
-   "title": "A study on the nonlinear impact of the digital economy on regional innovation performance: Mediating effects based on dual innovation networks",
-   "date": "2026-11-03",
-   "url": "https://doi.org/10.1016/j.techsoc.2026.103607",
-   "venue": "Technology in Society",
-   "authors": [
-    "Shuijuan Zhang",
-    "Hongyu Feng",
-    "Shuying Wang",
-    "Yujie Zhi",
-    "et al."
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
   }
  ]
