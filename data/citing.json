@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
+  {
+   "title": "China's regional AI innovation divide: Configurational pathways and spatiotemporal dynamics",
+   "date": "2026-12-12",
+   "url": "https://doi.org/10.1016/j.telpol.2026.103361",
+   "venue": "Telecommunications Policy",
+   "authors": [
+    "Can Lu",
+    "Jianlin Yang"
+   ],
+   "cites": [
+    "Exploring regional innovation ecosystems: an empirical study in China"
+   ]
+  },
   {
    "title": "Organizational Capabilities and Business Performance in SMEs: The Mediating Roles of Digital Technology Use and Innovation Performance",
    "date": "2026-12-09",
@@ -540,22 +553,6 @@
    ],
    "cites": [
     "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "Bridging Smart Factory and Industry 5.0: A MAPE-K Autonomic Intralogistics Mobile Robot",
-   "date": "2026-11-04",
-   "url": "https://doi.org/10.3390/machines14111299",
-   "venue": "Machines",
-   "authors": [
-    "Juan Daniel Marin-Segura",
-    "Luis Antonio Carrillo-Martinez",
-    "Debbie Hernández",
-    "Froylán Cortés-Santacruz",
-    "et al."
-   ],
-   "cites": [
-    "The Smart Factory: Exploring Adaptive and Flexible Manufacturing Solutions"
    ]
   }
  ]
