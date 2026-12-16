@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "title": "AI literacy, attitudes, and confidence toward healthcare AI among college students: Implications for digital health readiness and workforce preparedness",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1371/journal.pdig.0001880",
+   "venue": "PLOS Digital Health",
+   "authors": [
+    "Keren Dopelt",
+    "Rok Hrzic"
+   ],
+   "cites": [
+    "The Open Innovation in Science research field: a collaborative conceptualisation approach"
+   ]
+  },
+  {
+   "title": "How data elements reconstruct regional innovation ecosystems: Quasi-natural experimental evidence from China’s public data openness",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1016/j.technovation.2026.103808",
+   "venue": "Technovation",
+   "authors": [
+    "Ziyan Xu",
+    "Xunfeng Zhuo"
+   ],
+   "cites": [
+    "Creating and capturing value in a regional innovation ecosystem: a study of how manufacturing SMEs develop collaborative solutions",
+    "Exploring regional innovation ecosystems: an empirical study in China"
+   ]
+  },
   {
    "title": "China's regional AI innovation divide: Configurational pathways and spatiotemporal dynamics",
    "date": "2026-12-12",
@@ -528,31 +555,6 @@
    ],
    "cites": [
     "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
-   ]
-  },
-  {
-   "title": "Human capital as an intellectual capital dimension in SME open innovation: servant leadership, employee-oriented CSR and organizational support",
-   "date": "2026-11-05",
-   "url": "https://doi.org/10.1108/jic-04-2026-0262",
-   "venue": "Journal of Intellectual Capital",
-   "authors": [
-    "Anh Truong Thi Phuong",
-    "Ngoc Duy Pham"
-   ],
-   "cites": [
-    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
-   ]
-  },
-  {
-   "title": "Global Sharia Creative Economy Innovation Ecosystem (GSCEIE): Potential Collaboration Between Indonesia and the United States in Promoting GSCEIE",
-   "date": "2026-11-05",
-   "url": "https://journal.sakinahfinance.com/index.php/IJIPFF/article/view/72",
-   "venue": "International Journal of Islamic Personal and Family Finance",
-   "authors": [
-    "Edrida Pulungan"
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
    ]
   }
  ]
