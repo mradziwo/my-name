@@ -2,6 +2,38 @@
  "updated": "2026-12-16",
  "items": [
   {
+   "title": "Repricing human capital: how digital transformation shapes the corporate skill premium",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1108/jic-07-2026-0481",
+   "venue": "Journal of Intellectual Capital",
+   "authors": [
+    "Dan Zhou",
+    "Yanmei Xue",
+    "Rsha Ali Alghafes",
+    "Muath Ayman Tarawneh",
+    "et al."
+   ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
+   "title": "When AI Transparency Becomes Algorithmic Trust: The Sequential Path from Digital Platform Ecosystem Capability to B2B Value Co-Creation",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1080/1051712x.2026.2777633",
+   "venue": "Journal of Business-to-Business Marketing",
+   "authors": [
+    "Sudhir Rana",
+    "Munazza Saeed",
+    "Arpan Anand",
+    "Hany Mamdouh Selim",
+    "et al."
+   ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
    "title": "AI literacy, attitudes, and confidence toward healthcare AI among college students: Implications for digital health readiness and workforce preparedness",
    "date": "2026-12-14",
    "url": "https://doi.org/10.1371/journal.pdig.0001880",
@@ -26,6 +58,21 @@
    "cites": [
     "Creating and capturing value in a regional innovation ecosystem: a study of how manufacturing SMEs develop collaborative solutions",
     "Exploring regional innovation ecosystems: an empirical study in China"
+   ]
+  },
+  {
+   "title": "PRODUCT DEVELOPMENT PRACTICES THROUGH CROWDSOURCING AND CROWD-DESIGN",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.18624/e-tech.v19i1.1515",
+   "venue": "Revista E-Tech Tecnologias para Competitividade Industrial",
+   "authors": [
+    "Giorgio Gilwan da Silva",
+    "Guilherme Sauthier",
+    "Tiago Vinícius Ficagna",
+    "Matheus da Silveira Bento"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
    ]
   },
   {
@@ -515,46 +562,6 @@
    ],
    "cites": [
     "Digital transformation, for better or worse: a critical multi‐level research agenda"
-   ]
-  },
-  {
-   "title": "Innovation ouverte et collaborative dans les clusters : Analyse bibliométrique des tendances de recherche (2011-2026)",
-   "date": "2026-11-09",
-   "url": "https://doi.org/10.5281/zenodo.24106547",
-   "venue": "International Journal of Accounting, Finance, Auditing, Management and Economics",
-   "authors": [
-    "Chaymae EL BOUTAKMANTI",
-    "Mohamed Bouyarden",
-    "Halima Bakala"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "Assessing the effectiveness of regional innovation policy based on interactive mapping",
-   "date": "2026-11-06",
-   "url": "https://doi.org/10.29141/2218-5003-2026-17-5-4",
-   "venue": "Upravlenets",
-   "authors": [
-    "Irina Solovyova",
-    "Maria V. Podshivalova",
-    "Evgeny Akhmadeev"
-   ],
-   "cites": [
-    "Exploring regional innovation ecosystems: an empirical study in China"
-   ]
-  },
-  {
-   "title": "Growth in new technology-based firms: early partnerships and financial capital",
-   "date": "2026-11-05",
-   "url": "https://doi.org/10.1108/md-01-2026-0358",
-   "venue": "Management Decision",
-   "authors": [
-    "Hans Löfsten"
-   ],
-   "cites": [
-    "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
    ]
   }
  ]
