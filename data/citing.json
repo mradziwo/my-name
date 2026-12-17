@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
+  {
+   "title": "The role of firms in the emergence of complementary innovation ecosystems — An architectural perspective",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1016/j.respol.2026.105680",
+   "venue": "Research Policy",
+   "authors": [
+    "Michael Rennings",
+    "Anurag Piyamrao Wasnik",
+    "Varkey Jon Thomas",
+    "Elicia Maine",
+    "et al."
+   ],
+   "cites": [
+    "Ecosystem types: A systematic review on boundaries and goals"
+   ]
+  },
   {
    "title": "Repricing human capital: how digital transformation shapes the corporate skill premium",
    "date": "2026-12-15",
@@ -272,7 +288,7 @@
    "title": "How digital systems shape organisational resilience: A mechanism-based model from Australian infrastructure organisations",
    "date": "2026-11-27",
    "url": "https://doi.org/10.1016/j.joitmc.2026.100919",
-   "venue": "Journal of Open Innovation Technology Market and Complexity",
+   "venue": "Journal of Open Innovation: Technology, Market, and Complexity",
    "authors": [
     "Moataz Mahmoud",
     "Ka Ching Chan",
@@ -385,7 +401,7 @@
    "title": "Open innovation strategy for sustainability: A case study of a CO₂ capture patent using AI, ML and blockchain in the Colombian cocoa agroforestry system",
    "date": "2026-11-19",
    "url": "https://doi.org/10.1016/j.joitmc.2026.100915",
-   "venue": "Journal of Open Innovation Technology Market and Complexity",
+   "venue": "Journal of Open Innovation: Technology, Market, and Complexity",
    "authors": [
     "Henry Fernández Pinto",
     "Iván Guillermo Ramírez Zambrano",
@@ -480,7 +496,7 @@
    "title": "Evaluating Impact on Co-Researchers: Instruments for Participatory Projects and Insights from Practice with Citizens, Artists, and Artificial Intelligence Experts",
    "date": "2026-11-12",
    "url": "https://doi.org/10.5334/cstp.983",
-   "venue": "Citizen Science Theory and Practice",
+   "venue": "Citizen Science: Theory and Practice",
    "authors": [
     "Kathrin Meyer",
     "Lara Bauer",
@@ -510,7 +526,7 @@
    "title": "Opening the black box of digital banking transformation: A macro–meso–micro synthesis of service mechanisms and governance",
    "date": "2026-11-12",
    "url": "https://doi.org/10.1016/j.joitmc.2026.100908",
-   "venue": "Journal of Open Innovation Technology Market and Complexity",
+   "venue": "Journal of Open Innovation: Technology, Market, and Complexity",
    "authors": [
     "Syafruddin Chan",
     "Kurnia Asni"
@@ -549,19 +565,6 @@
     "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?",
     "Exploring regional innovation ecosystems: an empirical study in China",
     "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "The Research Landscape of Open Innovation in Southeast Asia: A Bibliometric Performance Analysis and Science Mapping Study",
-   "date": "2026-11-09",
-   "url": "https://doi.org/10.5530/jscires.20260609",
-   "venue": "Journal of Scientometric Research",
-   "authors": [
-    "Saloni Chaudhary",
-    "Anand Kumar Singh"
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
   }
  ]
