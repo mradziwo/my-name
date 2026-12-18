@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "title": "When breadth meets depth: how startup development shapes the innovation value of B2B knowledge sourcing",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1108/md-10-2025-3110",
+   "venue": "Management Decision",
+   "authors": [
+    "Stefan Marković",
+    "Miral Benali",
+    "Peyman Akhavan",
+    "Mehdi Bagherzadeh",
+    "et al."
+   ],
+   "cites": [
+    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
+   ]
+  },
   {
    "title": "The role of firms in the emergence of complementary innovation ecosystems — An architectural perspective",
    "date": "2026-12-16",
@@ -549,22 +565,6 @@
    ],
    "cites": [
     "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
-   ]
-  },
-  {
-   "title": "The structure of multistakeholder collaboration in innovating medical equipment during the COVID-19 pandemic in Indonesia: An innovation ecosystem perspective",
-   "date": "2026-11-10",
-   "url": "https://doi.org/10.1080/20421338.2026.2722846",
-   "venue": "African Journal of Science Technology Innovation and Development",
-   "authors": [
-    "Indah Purwaningsih",
-    "Ria Hardiyati",
-    "Leo Aldianto"
-   ],
-   "cites": [
-    "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?",
-    "Exploring regional innovation ecosystems: an empirical study in China",
-    "Ecosystem types: A systematic review on boundaries and goals"
    ]
   }
  ]
