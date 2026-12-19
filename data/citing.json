@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
    "title": "When breadth meets depth: how startup development shapes the innovation value of B2B knowledge sourcing",
@@ -170,6 +170,19 @@
    "venue": "Advances in management and applied economics",
    "authors": [
     "Sandra Yesenia Pinzón-Castro"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "FROM INNOVATION CAPACITY TO INNOVATION ECOSYSTEMS: THE ROLE OF UNIVERSITIES IN WIDENING COUNTRIES",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.5281/zenodo.24933448",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "Marija Radosavljević",
+    "Biljana Đorđević"
    ],
    "cites": [
     "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
@@ -377,7 +390,7 @@
    "url": "https://doi.org/10.11116/9789461667779",
    "venue": "Leuven University Press eBooks",
    "authors": [
-    "Guda Van Noort",
+    "Guda van Noort",
     "Tamar de Waal",
     "Esther Weltevrede",
     "Bidisha Chaudhuri",
@@ -396,6 +409,18 @@
     "Vasantha Shanmugam",
     "Anitha Kulasekaran",
     "Narmadha K."
+   ],
+   "cites": [
+    "Ecosystem types: A systematic review on boundaries and goals"
+   ]
+  },
+  {
+   "title": "Entrepreneurship and Innovation as Drivers of Economic Transformation and Social Progress: A Narrative Literature Review",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.5281/zenodo.24462518",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "Pratyusha Gupta"
    ],
    "cites": [
     "Ecosystem types: A systematic review on boundaries and goals"
@@ -536,35 +561,6 @@
    ],
    "cites": [
     "Digital transformation, for better or worse: a critical multi‐level research agenda"
-   ]
-  },
-  {
-   "title": "Opening the black box of digital banking transformation: A macro–meso–micro synthesis of service mechanisms and governance",
-   "date": "2026-11-12",
-   "url": "https://doi.org/10.1016/j.joitmc.2026.100908",
-   "venue": "Journal of Open Innovation: Technology, Market, and Complexity",
-   "authors": [
-    "Syafruddin Chan",
-    "Kurnia Asni"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "From sharing to shaping: how social knowledge sharing drives social performance in local cuisine tourism MSMEs in central java through asymmetric open innovation",
-   "date": "2026-11-10",
-   "url": "https://doi.org/10.1007/s43546-026-01560-4",
-   "venue": "SN Business & Economics",
-   "authors": [
-    "Wiwiek Rabiatul Adawiyah",
-    "Hijroh Rokhayati",
-    "Bambang Agus Pramuka",
-    "Poppy Dian Indira Kusuma",
-    "et al."
-   ],
-   "cites": [
-    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
    ]
   }
  ]
