@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
   {
    "title": "When breadth meets depth: how startup development shapes the innovation value of B2B knowledge sourcing",
@@ -15,6 +15,18 @@
    ],
    "cites": [
     "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
+   ]
+  },
+  {
+   "title": "Collaborative Innovation Systems: A Systematic Literature Review of Determinants and Organizational Performance Outcomes",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.2991/978-94-6239-917-4_12",
+   "venue": "Advances in Social Science, Education and Humanities Research",
+   "authors": [
+    "Arini Adiputri"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
    ]
   },
   {
@@ -234,6 +246,19 @@
    ]
   },
   {
+   "title": "From Survival to Innovation: A Capability-Based View of Crisis Response in Service Organisations",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.24840/2183-0606_014.001_0027",
+   "venue": "Journal of Innovation Management",
+   "authors": [
+    "Saeed Mousa",
+    "Taoufik Bouraoui"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
    "title": "Innovation and Entrepreneurial ecosystems: A study on SMEs and technological innovation for the Industrial Internet of Things",
    "date": "2026-12-03",
    "url": "https://doi.org/10.1016/j.technovation.2026.103787",
@@ -260,6 +285,19 @@
    ],
    "cites": [
     "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
+   ]
+  },
+  {
+   "title": "Generative AI as ESG Transition Intelligence: Toward a Conceptual Framework for AI-Augmented Sustainability Governance",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1016/j.joitmc.2026.100933",
+   "venue": "Journal of Open Innovation: Technology, Market, and Complexity",
+   "authors": [
+    "Sicelo Leonard Makapela",
+    "Bianca Ifeoma Chigbu"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
    ]
   },
   {
@@ -517,50 +555,6 @@
    ],
    "cites": [
     "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "Analisis Ekosistem Bisnis UMKM Café Kopi di Kota Sukabumi",
-   "date": "2026-11-13",
-   "url": "https://doi.org/10.58812/jmws.v5i11.4124",
-   "venue": "Jurnal Multidisiplin West Science",
-   "authors": [
-    "Tina Isnaeni",
-    "Yusuf Iskandar",
-    "Ikmalul Miftah Zainutthalibien"
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "Evaluating Impact on Co-Researchers: Instruments for Participatory Projects and Insights from Practice with Citizens, Artists, and Artificial Intelligence Experts",
-   "date": "2026-11-12",
-   "url": "https://doi.org/10.5334/cstp.983",
-   "venue": "Citizen Science: Theory and Practice",
-   "authors": [
-    "Kathrin Meyer",
-    "Lara Bauer",
-    "Mathieu Mahve-Beydokhti",
-    "Martina Mara"
-   ],
-   "cites": [
-    "The Open Innovation in Science research field: a collaborative conceptualisation approach"
-   ]
-  },
-  {
-   "title": "Digital Standardization and Interoperability in BRICS Digital Ecosystems",
-   "date": "2026-11-12",
-   "url": "https://doi.org/10.3390/informatics13110192",
-   "venue": "Informatics",
-   "authors": [
-    "Svetlana Valerievna Ratner",
-    "Aracelly Fernanda Núñez-Naranjo",
-    "Robert Sarinyan",
-    "Yevgenya Hakobyan"
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
   }
  ]
