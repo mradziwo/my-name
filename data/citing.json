@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "title": "How managers experience digital transformation: a liminality perspective",
+   "date": "2026-12-22",
+   "url": "https://doi.org/10.1080/00208825.2026.2778382",
+   "venue": "International Studies of Management and Organization",
+   "authors": [
+    "Thomas M. Begley",
+    "Peter G. Dominick",
+    "Dimitra Iordanoglou",
+    "Theano Lianidou",
+    "et al."
+   ],
+   "cites": [
+    "Ecosystem effectuation: creating new value through open innovation during a pandemic"
+   ]
+  },
+  {
+   "title": "Machine Learning Applications in the Textile Industry: Quality Control, Process Optimisation and Intelligent Manufacturing",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.14502/69.2025161",
+   "venue": "Tekstilec",
+   "authors": [
+    "Xihang Xu",
+    "Xi Wang",
+    "Wei Chen",
+    "Qinfang Qian",
+    "et al."
+   ],
+   "cites": [
+    "Textile Fabric Defect Detection Using Enhanced Deep Convolutional Neural Network with Safe Human–Robot Collaborative Interaction"
+   ]
+  },
   {
    "title": "Strategic Product Innovation and Organizational Productivity of Deposit Money Banks in Cross River State, Nigeria",
    "date": "2026-12-21",
@@ -44,6 +76,20 @@
    ],
    "cites": [
     "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
+   ]
+  },
+  {
+   "title": "LEADERS’ EMOTIONAL INTELLIGENCE AND SUSTAINABLE PERFORMANCE IN REAL ESTATE SALES: MEDIATION BY JOB SATISFACTION AND MODERATION BY DIGITAL ORGANIZATIONAL CULTURE",
+   "date": "2026-12-21",
+   "url": "https://radjapublika.com/index.php/IJEBAS/article/view/6948",
+   "venue": "International Journal of Economic, Business, Accounting, Agriculture Management and Sharia Administration (IJEBAS)",
+   "authors": [
+    "Dwi Agustia",
+    "Agus Siswanto",
+    "Aftoni Sutanto"
+   ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
   },
   {
@@ -519,47 +565,6 @@
    ],
    "cites": [
     "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "Dijitalleşme ve E-Sporun Satın Alma Psikolojisine Etkisi",
-   "date": "2026-11-19",
-   "url": "https://doi.org/10.37609/akya.4432.c21302",
-   "venue": "Akademisyen Kitabevi eBooks",
-   "authors": [
-    "Şeref Eroğlu"
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
-   ]
-  },
-  {
-   "title": "Open innovation strategy for sustainability: A case study of a CO₂ capture patent using AI, ML and blockchain in the Colombian cocoa agroforestry system",
-   "date": "2026-11-19",
-   "url": "https://doi.org/10.1016/j.joitmc.2026.100915",
-   "venue": "Journal of Open Innovation: Technology, Market, and Complexity",
-   "authors": [
-    "Henry Fernández Pinto",
-    "Iván Guillermo Ramírez Zambrano",
-    "Stephanie Prada Villamizar",
-    "Diego Andrés Angarita Moncada",
-    "et al."
-   ],
-   "cites": [
-    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
-   ]
-  },
-  {
-   "title": "The Path from Open Innovation to Innovation Performance: The Roles of Employee Perseverance of Effort and Thriving at Work",
-   "date": "2026-11-17",
-   "url": "https://doi.org/10.3390/systems14111471",
-   "venue": "Systems",
-   "authors": [
-    "Derya YÜCEL",
-    "Muhsin Halis"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
    ]
   }
  ]
