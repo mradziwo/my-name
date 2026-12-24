@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "title": "Preferencias del consumidor de productos apícolas y percepción de innovación comercial: un análisis del mercado del cantón Ambato, Ecuador",
+   "date": "2026-12-23",
+   "url": "https://doi.org/10.33262/ct.v5i4.109",
+   "venue": "Ciencia & Turismo",
+   "authors": [
+    "Amparito Cecilia León Saltos"
+   ],
+   "cites": [
+    "The Future of Open Innovation"
+   ]
+  },
   {
    "title": "How managers experience digital transformation: a liminality perspective",
    "date": "2026-12-22",
@@ -375,6 +387,21 @@
    ]
   },
   {
+   "title": "The Transformative Digital Innovation Model (TDIM): A Systemic Framework for Scaling the Adoption of Digital Agricultural Technologies among Smallholder Farmers in Sub-Saharan Africa",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.30871/jaic.v10i6.14187",
+   "venue": "Journal of Applied Informatics and Computing",
+   "authors": [
+    "Petros Venganai Gavai",
+    "Mampilo M. Phahlane",
+    "Beauty Mugoniwa",
+    "Charles Mbohwa"
+   ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
    "title": "Innovation ecosystems in times of crisis: a dynamic capabilities approach",
    "date": "2026-12-01",
    "url": "https://doi.org/10.1016/j.jik.2026.101220",
@@ -539,32 +566,6 @@
    ],
    "cites": [
     "Ecosystem effectuation: creating new value through open innovation during a pandemic"
-   ]
-  },
-  {
-   "title": "Designing Inclusive Learning Ecosystems for Marginalised Gig Workers in the Digital Economy towards Sustainability",
-   "date": "2026-11-20",
-   "url": "https://doi.org/10.64211/oidaijsd191104",
-   "venue": "OIDA International Journal of Sustainable Development",
-   "authors": [
-    "Vasantha Shanmugam",
-    "Anitha Kulasekaran",
-    "Narmadha K."
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "Entrepreneurship and Innovation as Drivers of Economic Transformation and Social Progress: A Narrative Literature Review",
-   "date": "2026-11-20",
-   "url": "https://doi.org/10.5281/zenodo.24462518",
-   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-   "authors": [
-    "Pratyusha Gupta"
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
    ]
   }
  ]
