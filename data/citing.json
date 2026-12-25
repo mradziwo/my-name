@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "title": "User innovators' unfairness perceptions when firms commercialize their innovations",
+   "date": "2026-12-24",
+   "url": "https://doi.org/10.1016/j.respol.2026.105691",
+   "venue": "Research Policy",
+   "authors": [
+    "Tuong-Vi Sophie Quach",
+    "Nikolaus Franke"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "Analyse bibliométrique des relations entre innovation, gouvernance et performance",
+   "date": "2026-12-23",
+   "url": "https://doi.org/10.5281/zenodo.25572873",
+   "venue": "African Scientific Journal",
+   "authors": [
+    "Fatima Ezzahra BEN MALLEM",
+    "Karima Touili"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
   {
    "title": "Preferencias del consumidor de productos apícolas y percepción de innovación comercial: un análisis del mercado del cantón Ambato, Ecuador",
    "date": "2026-12-23",
@@ -534,38 +560,6 @@
    ],
    "cites": [
     "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
-   ]
-  },
-  {
-   "title": "Open Innovation Theory and Kotter Eight Step Change Model in the Digital Transformation of Trinity Broadcasting Network (TBN)",
-   "date": "2026-11-26",
-   "url": "https://doi.org/10.47191/rajar/v12i11.04",
-   "venue": "RA Journal Of Applied Research",
-   "authors": [
-    "Kironde Muwanguzi",
-    "Alinitwe Joshua",
-    "Arodah Thomas",
-    "Mwawasi Renson",
-    "et al."
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "Digital Citizenship",
-   "date": "2026-11-25",
-   "url": "https://doi.org/10.11116/9789461667779",
-   "venue": "Leuven University Press eBooks",
-   "authors": [
-    "Guda van Noort",
-    "Tamar de Waal",
-    "Esther Weltevrede",
-    "Bidisha Chaudhuri",
-    "et al."
-   ],
-   "cites": [
-    "Ecosystem effectuation: creating new value through open innovation during a pandemic"
    ]
   }
  ]
