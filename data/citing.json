@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "title": "Negotiating convenience and urgency: an interpretive phenomenological study of E-wallets and double-date promotional consumption in digital marketplace ecosystems",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1108/qmr-05-2026-0140",
+   "venue": "Qualitative Market Research: An International Journal",
+   "authors": [
+    "Ahmad Nuh",
+    "Zohra Ghali",
+    "Muhammad Rafi Mudzakky"
+   ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
+   "title": "Dijital Dönüşümden Dijital Girişimciliğe: Örgütlerde Değer Oluşturmanın Yeni Mantığı",
+   "date": "2026-12-27",
+   "url": "https://doi.org/10.58830/ozgur.pub1656",
+   "venue": "Özgür Yayınları eBooks",
+   "authors": [
+    "Tarık Karamolla",
+    "Mustafa Cihan Yaralı"
+   ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
+   "title": "Exponential Technologies for Business and Society: A Multilevel Perspective",
+   "date": "2026-12-26",
+   "url": "https://doi.org/10.1177/00076503261511627",
+   "venue": "Business & Society",
+   "authors": [
+    "Valentina Cucino",
+    "Giulio Ferrigno",
+    "Giovanni Battista Dagnino",
+    "Andreas Kaplan",
+    "et al."
+   ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
   {
    "title": "User innovators' unfairness perceptions when firms commercialize their innovations",
    "date": "2026-12-24",
@@ -508,58 +551,15 @@
    ]
   },
   {
-   "title": "How digital systems shape organisational resilience: A mechanism-based model from Australian infrastructure organisations",
-   "date": "2026-11-27",
-   "url": "https://doi.org/10.1016/j.joitmc.2026.100919",
-   "venue": "Journal of Open Innovation: Technology, Market, and Complexity",
+   "title": "Linking Dynamic Capabilities, Entrepreneurial Orientation, and Business Model Innovation in Emerging Markets",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.31410/limen.s.p.2025.1",
+   "venue": "International scientific business conference LIMEN Leadership, innovation, manag. economics: Integrated politics of research",
    "authors": [
-    "Moataz Mahmoud",
-    "Ka Ching Chan",
-    "Mustafa Ally"
+    "Rezart Prifti"
    ],
    "cites": [
     "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "Digital obesity and the sustainability paradox: a socio-technical framework for understanding hyperconnectivity and information overload",
-   "date": "2026-11-27",
-   "url": "https://doi.org/10.1108/jices-06-2026-0309",
-   "venue": "Journal of Information Communication and Ethics in Society",
-   "authors": [
-    "Rana Özyurt Kaptanoğlu"
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
-   ]
-  },
-  {
-   "title": "The Role of Higher Education Institutions in Shaping Innovation Culture: Insights from Oman",
-   "date": "2026-11-27",
-   "url": "https://doi.org/10.18421/tem154-64",
-   "venue": "TEM Journal",
-   "authors": [
-    "Ahmed Al Rabaani",
-    "Houda Abdullah Mohammed Al-Housni",
-    "Adil Al-Busaid",
-    "Mohammed Al-Rizeiqi",
-    "et al."
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "The role of culture throughout the entrepreneurial process",
-   "date": "2026-11-26",
-   "url": "https://doi.org/10.1007/s11365-026-01270-1",
-   "venue": "International Entrepreneurship and Management Journal",
-   "authors": [
-    "Felipe Rafael Cáceres Carrasco",
-    "José Fernández‐Serrano"
-   ],
-   "cites": [
-    "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
    ]
   }
  ]
