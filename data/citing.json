@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "title": "Knowledge transfer in open innovation: a scientometrics analysis",
+   "date": "2026-12-30",
+   "url": "https://doi.org/10.1057/s41599-026-09145-0",
+   "venue": "Humanities and Social Sciences Communications",
+   "authors": [
+    "Changfeng Wang",
+    "Yating Zhou",
+    "Qi Fang",
+    "Rui Sun"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "External Resources Revisited: Social Media Followers and Product Performance",
+   "date": "2026-12-29",
+   "url": "https://doi.org/10.1111/joms.70170",
+   "venue": "Journal of Management Studies",
+   "authors": [
+    "Anil Rajnikant Doshi",
+    "Tobias Kretschmer"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "Asymmetry and heterogeneity in inter-industry productivity spillovers",
+   "date": "2026-12-29",
+   "url": "https://doi.org/10.1093/icc/dtag062",
+   "venue": "Industrial and Corporate Change",
+   "authors": [
+    "Gaurav Gopal Bairy",
+    "Prateek Raj",
+    "Sai Krishna Yayavaram"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "Predicting Fabric Quality with Machine Learning: A Case Study on Denim Production Data",
+   "date": "2026-12-29",
+   "url": "https://doi.org/10.32710/tekstilvekonfeksiyon.1813316",
+   "venue": "TEKSTİL VE KONFEKSİYON",
+   "authors": [
+    "Ömer Demircan",
+    "Saltuk Buğra Selçuklu",
+    "Ercan Şenyiğit"
+   ],
+   "cites": [
+    "Textile Fabric Defect Detection Using Enhanced Deep Convolutional Neural Network with Safe Human–Robot Collaborative Interaction"
+   ]
+  },
+  {
+   "title": "The antecedents and consequences of technology adoption in entrepreneurial ecosystems: Current perspectives and future directions",
+   "date": "2026-12-29",
+   "url": "https://doi.org/10.1016/j.techfore.2026.125012",
+   "venue": "Technological Forecasting and Social Change",
+   "authors": [
+    "Janina D. Voigt",
+    "Matthias Menter",
+    "Sascha Kraus",
+    "Gagan Deep Sharma"
+   ],
+   "cites": [
+    "Efficient Triple Helix collaboration fostering local niche innovation projects – A case from Denmark"
+   ]
+  },
+  {
+   "title": "Sustainable Business Innovation: Challenges and Opportunities",
+   "date": "2026-12-29",
+   "url": "https://doi.org/10.36096/ijbes.v8i9.1605",
+   "venue": "International Journal of Business Ecosystem and Strategy (2687-2293)",
+   "authors": [
+    "Dinko Herman Boikanyo",
+    "Godknows Gomwe"
+   ],
+   "cites": [
+    "The Oxford Handbook of Open Innovation"
+   ]
+  },
   {
    "title": "Negotiating convenience and urgency: an interpretive phenomenological study of E-wallets and double-date promotional consumption in digital marketplace ecosystems",
    "date": "2026-12-28",
@@ -13,6 +97,21 @@
    ],
    "cites": [
     "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
+  {
+   "title": "Mapping the Sustainable Entrepreneurship and Innovation Research: A Bibliometric Analysis",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1002/sd.72133",
+   "venue": "Sustainable Development",
+   "authors": [
+    "Ahmed Adel Tantawy",
+    "Ramjanul Ahsan",
+    "Ismail Boujnane",
+    "Joseph Amankwah‐Amoah"
+   ],
+   "cites": [
+    "Ecosystem types: A systematic review on boundaries and goals"
    ]
   },
   {
@@ -466,104 +565,6 @@
    ],
    "cites": [
     "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "From Survival to Innovation: A Capability-Based View of Crisis Response in Service Organisations",
-   "date": "2026-12-04",
-   "url": "https://doi.org/10.24840/2183-0606_014.001_0027",
-   "venue": "Journal of Innovation Management",
-   "authors": [
-    "Saeed Mousa",
-    "Taoufik Bouraoui"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "Innovation and Entrepreneurial ecosystems: A study on SMEs and technological innovation for the Industrial Internet of Things",
-   "date": "2026-12-03",
-   "url": "https://doi.org/10.1016/j.technovation.2026.103787",
-   "venue": "Technovation",
-   "authors": [
-    "Aldo Stornelli",
-    "Daniel Sunghwan Cho"
-   ],
-   "cites": [
-    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
-   ]
-  },
-  {
-   "title": "The Transformative Digital Innovation Model (TDIM): A Systemic Framework for Scaling the Adoption of Digital Agricultural Technologies among Smallholder Farmers in Sub-Saharan Africa",
-   "date": "2026-12-02",
-   "url": "https://doi.org/10.30871/jaic.v10i6.14187",
-   "venue": "Journal of Applied Informatics and Computing",
-   "authors": [
-    "Petros Venganai Gavai",
-    "Mampilo M. Phahlane",
-    "Beauty Mugoniwa",
-    "Charles Mbohwa"
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
-   ]
-  },
-  {
-   "title": "Innovation ecosystems in times of crisis: a dynamic capabilities approach",
-   "date": "2026-12-01",
-   "url": "https://doi.org/10.1016/j.jik.2026.101220",
-   "venue": "Journal of Innovation & Knowledge",
-   "authors": [
-    "Dominique Lepore",
-    "Lorenzo Compagnucci",
-    "Francesca Spigarelli",
-    "Alessandra Micozzi",
-    "et al."
-   ],
-   "cites": [
-    "Innovation, entrepreneurial, knowledge, and business ecosystems: Old wine in new bottles?"
-   ]
-  },
-  {
-   "title": "Generative AI as ESG Transition Intelligence: Toward a Conceptual Framework for AI-Augmented Sustainability Governance",
-   "date": "2026-12-01",
-   "url": "https://doi.org/10.1016/j.joitmc.2026.100933",
-   "venue": "Journal of Open Innovation: Technology, Market, and Complexity",
-   "authors": [
-    "Sicelo Leonard Makapela",
-    "Bianca Ifeoma Chigbu"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "Quality Management Systems and Digital Transformation: From Hierarchical to Autonomous Control",
-   "date": "2026-11-30",
-   "url": "https://doi.org/10.12776/qip.v30i3.2417",
-   "venue": "Quality Innovation Prosperity",
-   "authors": [
-    "Radek Lhotský",
-    "Jaroslav Josefi",
-    "Darja Noskievičová"
-   ],
-   "cites": [
-    "The Smart Factory: Exploring Adaptive and Flexible Manufacturing Solutions"
-   ]
-  },
-  {
-   "title": "Going all in with digital: Discursive justifications, aspirations, and means in European national digital strategies",
-   "date": "2026-11-30",
-   "url": "https://doi.org/10.1016/j.techfore.2026.124976",
-   "venue": "Technological Forecasting and Social Change",
-   "authors": [
-    "Kirsi Kellokangas",
-    "Paavo Ritala",
-    "Henri Hussinki"
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
   }
  ]
