@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "title": "Knowledge transfer in open innovation: a scientometrics analysis",
@@ -11,6 +11,30 @@
     "Yating Zhou",
     "Qi Fang",
     "Rui Sun"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "Dijital Çağda Yönetim",
+   "date": "2026-12-30",
+   "url": "https://doi.org/10.58830/ozgur.pub1932",
+   "venue": "Özgür Yayınları eBooks",
+   "authors": [
+    "Nurcan Çetiner"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "Platform Ekonomisinde Yerleşik Sigorta: Örgütsel Ağlar ve Güç Asimetrisi",
+   "date": "2026-12-30",
+   "url": "https://doi.org/10.58830/ozgur.pub1932.c8997",
+   "venue": "Özgür Yayınları eBooks",
+   "authors": [
+    "Erdinç Cesur"
    ],
    "cites": [
     "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
@@ -535,36 +559,6 @@
    ],
    "cites": [
     "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "Enhancing Financial Performance Through Exploitation and Exploration: The Mediating Role of Innovation Capacity and the Moderating Role of Market Complexity in Indonesian Batik SMEs",
-   "date": "2026-12-06",
-   "url": "https://doi.org/10.32764/m2n42h37",
-   "venue": "MARGIN ECO",
-   "authors": [
-    "Zakiyah Zulfa Rahmah",
-    "Sudarmiatin Sudarmiatin",
-    "Puji Handayati",
-    "Naswan Suharsono"
-   ],
-   "cites": [
-    "Digital transformation, for better or worse: a critical multi‐level research agenda"
-   ]
-  },
-  {
-   "title": "Balancing top-down steering and bottom-up action: productive tensions and complementarities between mission-oriented innovation systems and ecosystems",
-   "date": "2026-12-05",
-   "url": "https://doi.org/10.1016/j.eist.2026.101244",
-   "venue": "Environmental Innovation and Societal Transitions",
-   "authors": [
-    "Jinghan Li",
-    "Maral Mahdad",
-    "Cees Leeuwis",
-    "Laurens Klerkx"
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
    ]
   }
  ]
