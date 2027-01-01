@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "title": "A measurement model of digital transformation: Evidence from China’s automotive industry",
+   "date": "2027-01-01",
+   "url": "https://doi.org/10.21833/ijaas.2027.01.003",
+   "venue": "International Journal of ADVANCED AND APPLIED SCIENCES",
+   "authors": [
+    "Dandan Wang",
+    "Suraporn Onputtha",
+    "Sarakul Sukortprommee"
+   ],
+   "cites": [
+    "Digital transformation, for better or worse: a critical multi‐level research agenda"
+   ]
+  },
   {
    "title": "Knowledge transfer in open innovation: a scientometrics analysis",
    "date": "2026-12-30",
@@ -23,6 +37,18 @@
    "venue": "Özgür Yayınları eBooks",
    "authors": [
     "Nurcan Çetiner"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "INOVAÇÃO ABERTA EM GRANDES EMPRESAS DE TECNOLOGIA DA INFORMAÇÃO: ESTRATÉGIAS, PRÁTICAS, DESAFIOS E IMPACTOS NA COMPETITIVIDADE ORGANIZACIONAL",
+   "date": "2026-12-30",
+   "url": "https://doi.org/10.5281/zenodo.25810325",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "Presleyson Plínio de Lima"
    ],
    "cites": [
     "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
@@ -221,11 +247,13 @@
    ]
   },
   {
-   "title": null,
+   "title": "Integrating English language learning and communicative-translation practice in philology students’ professional training",
    "date": "2026-12-23",
    "url": "https://doi.org/10.70286/isu-23.12.2026",
    "venue": "",
-   "authors": [],
+   "authors": [
+    "Olena O. KARPENKO"
+   ],
    "cites": [
     "Digital transformation, for better or worse: a critical multi‐level research agenda"
    ]
@@ -528,34 +556,6 @@
    "venue": "Advances in management and applied economics",
    "authors": [
     "Sandra Yesenia Pinzón-Castro"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "FROM INNOVATION CAPACITY TO INNOVATION ECOSYSTEMS: THE ROLE OF UNIVERSITIES IN WIDENING COUNTRIES",
-   "date": "2026-12-07",
-   "url": "https://doi.org/10.5281/zenodo.24933448",
-   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-   "authors": [
-    "Marija Radosavljević",
-    "Biljana Đorđević"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
-   ]
-  },
-  {
-   "title": "Dynamic green technology investment matching strategies under uncertainty: A decision framework integrating preference modeling with goodwill–greenness dimensions",
-   "date": "2026-12-06",
-   "url": "https://doi.org/10.1016/j.omega.2026.103716",
-   "venue": "Omega",
-   "authors": [
-    "Jingyi Wang",
-    "Hua Xu",
-    "Minggang Wang",
-    "Lixin Tian"
    ],
    "cites": [
     "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
