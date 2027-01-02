@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "title": "A measurement model of digital transformation: Evidence from China’s automotive industry",
@@ -133,6 +133,34 @@
    ],
    "cites": [
     "The Oxford Handbook of Open Innovation"
+   ]
+  },
+  {
+   "title": "Concurrent market–technology–policy design for electric vehicle innovation: Integrating digital demand, patent intelligence, and cross-country policy–market context through open innovation",
+   "date": "2026-12-29",
+   "url": "https://doi.org/10.1016/j.joitmc.2026.100937",
+   "venue": "Journal of Open Innovation: Technology, Market, and Complexity",
+   "authors": [
+    "Trifandi Lasalewo",
+    "Dwi Adi Purnama"
+   ],
+   "cites": [
+    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
+   ]
+  },
+  {
+   "title": "Multidimensional Strategic Collaboration: Exploring the Mediating Role of Knowledge and Innovation Exchange Within SMES' Innovation Ecosystem",
+   "date": "2026-12-29",
+   "url": "https://doi.org/10.15728/bbr.2024.2089",
+   "venue": "Brazilian Business Review",
+   "authors": [
+    "Sunday Alexander Theophilus Noya",
+    "Armanu Thoyib",
+    "Risna Wijayanti",
+    "Ananda Sabil Hussein"
+   ],
+   "cites": [
+    "Open innovation in SMEs: Exploring inter-organizational relationships in an ecosystem"
    ]
   },
   {
@@ -534,31 +562,6 @@
    ],
    "cites": [
     "The Oxford Handbook of Open Innovation"
-   ]
-  },
-  {
-   "title": "Сценарний аналіз координації портфеля інноваційно-інвестиційних проєктів",
-   "date": "2026-12-08",
-   "url": "https://doi.org/10.54929/3041-2390-2026-10-02-02",
-   "venue": "Вісник Академії праці, соціальних відносин і туризму. Серія: економіка, психологія та управління",
-   "authors": [
-    "Tetiana Hudz",
-    "Maksym V. Lytvyniuk"
-   ],
-   "cites": [
-    "Ecosystem types: A systematic review on boundaries and goals"
-   ]
-  },
-  {
-   "title": "The Role of Open Innovation and Social Innovation Barriers in Social Innovation Approach in Manufacturing Firms",
-   "date": "2026-12-07",
-   "url": "https://doi.org/10.47260/amae/1713",
-   "venue": "Advances in management and applied economics",
-   "authors": [
-    "Sandra Yesenia Pinzón-Castro"
-   ],
-   "cites": [
-    "The open innovation research landscape: established perspectives and emerging themes across different levels of analysis"
    ]
   }
  ]
